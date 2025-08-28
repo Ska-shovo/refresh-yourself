@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relax Your Mind - Unlock Your Inner Cosmos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Starry Night Background -->
+    <div class="universe-bg">
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <div class="clouds"></div>
+    </div>
+
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <div class="content">
+            <h1 class="main-title">Relax Your Mind</h1>
+            <p class="tagline">Unlock your inner cosmos</p>
+            <button id="start-meditation" class="glow-button">Start Meditation</button>
+        </div>
+    </div>
+
+    <!-- Timer Selection Modal -->
+    <div id="timer-modal" class="modal">
+        <div class="modal-content">
+            <h2>Choose Your Meditation Time</h2>
+            <div class="timer-options">
+                <button class="timer-btn" data-time="10">10 sec</button>
+                <button class="timer-btn" data-time="30">30 sec</button>
+                <button class="timer-btn" data-time="60">1 min</button>
+                <button class="timer-btn" data-time="300">5 min</button>
+                <button class="timer-btn" data-time="custom">Custom</button>
+            </div>
+            <div id="custom-time-input" class="custom-input hidden">
+                <input type="number" id="custom-minutes" placeholder="Minutes" min="1" max="60">
+                <input type="number" id="custom-seconds" placeholder="Seconds" min="0" max="59">
+                <button id="start-custom" class="glow-button">Start</button>
+            </div>
+            <button id="close-modal" class="close-btn">×</button>
+        </div>
+    </div>
+
+    <!-- Meditation Screen -->
+    <div id="meditation-screen" class="page">
+        <div class="meditation-content">
+            <div class="timer-circle">
+                <div class="timer-display" id="timer-display">00:00</div>
+                <div class="breath-animation"></div>
+            </div>
+            <div class="quote-container">
+                <p id="current-quote" class="meditation-quote">Breathe in calm, breathe out stress.</p>
+            </div>
+            <button id="stop-meditation" class="stop-btn">End Session</button>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="page">
+        <div class="dashboard-content">
+            <h2>Track Your Mind</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Time</h3>
+                    <p id="total-time">0 min</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Sessions</h3>
+                    <p id="total-sessions">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Calm Score</h3>
+                    <p id="calm-score">0%</p>
+                </div>
+            </div>
+            <div class="ai-feedback">
+                <h3>AI Insights</h3>
+                <p id="ai-message">Start your meditation journey to receive personalized insights.</p>
+            </div>
+            <button id="back-to-meditation" class="glow-button">Meditate Again</button>
+        </div>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div id="chatbot" class="chatbot">
+        <div class="chat-bubble" id="chat-bubble">
+            <span>Talk to Acharya</span>
+            <div class="typing-indicator hidden">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="chat-window hidden" id="chat-window">
+            <div class="chat-header">
+                <h3>Acharya AI</h3>
+                <button id="close-chat">×</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message ai-message">
+                    <p>Hello! I'm Acharya, your meditation guide. How can I help you today?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chat-input" placeholder="Ask me anything...">
+                <button id="send-message">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Button -->
+    <div class="info-button" id="info-button">
+        <span>ℹ</span>
+        <span class="info-button-text">Info</span>
+    </div>
+
+    <!-- Info Modal -->
+    <div id="info-modal" class="modal">
+        <div class="modal-content info-content">
+            <div class="developer-info">
+                <img src="https://ik.imagekit.io/storycycle/story/1.jpg?updatedAt=1756355097399" alt="Shovo Kumar Acharjo" class="developer-image">
+                <h3>Developed by</h3>
+                <h4>Shovo Kumar Acharjo</h4>
+                <p>Department of EDTE, UFTB</p>
+            </div>
+            <button id="close-info" class="close-btn">×</button>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="relax-music" loop>
+        <source src="relax.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="background-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="bell-sound">
+        <source src="bell.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
